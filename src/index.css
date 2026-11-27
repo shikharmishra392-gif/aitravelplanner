@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-accent-orange: #f97316;
+  --color-accent-blue: #2563eb;
+  --color-accent-teal: #0d9488;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #0A0A0A; /* Elegant deep black */
+  color: #FFFFFF; /* High contrast editorial white */
+  letter-spacing: -0.01em;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Custom layout utilities */
+.glass-panel {
+  background: #151515;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.dark-glass-panel {
+  background: #0A0A0A;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Custom animated dashes for map paths */
+.stroke-dash-animated {
+  stroke-dasharray: 6, 4;
+  animation: dash 30s linear infinite;
+}
+
+@keyframes dash {
+  to {
+    stroke-dashoffset: -1000;
+  }
+}
+

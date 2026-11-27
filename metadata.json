@@ -1,0 +1,6 @@
+{
+  "name": "WanderPlan AI",
+  "description": "An interactive, AI-powered travel planner that generates highly personalized itineraries, curated stays, local dining suggestions, real-time weather, interactive visual route maps, and a smart chat companion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
